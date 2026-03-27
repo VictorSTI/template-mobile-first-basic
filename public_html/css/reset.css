@@ -1,0 +1,40 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 1rem;
+    font-family: sans-serif;
+    color: #333;
+    text-decoration: none;
+    list-style: none;
+    outline: none;
+}
+
+:root {
+    /* CORES */
+    --color-page-title: #888888;
+    --color-footer: #AAAAAA;
+
+    --bg-color-body: #EEEEEE;
+    --bg-color-primary: #1f2d39;
+    --bg-color-secondary: #263746;
+    --bg-color-terciary: #2f4457;
+
+    /* DIMENSÕES */
+    --nav-menu-item-height: 54px;
+    --nav-menu-item-height-desktop: 40px;
+    --nav-menu-icon-width: 26px;
+    --nav-menu-icon-width-desktop: 22px;
+    --logo-height-desktop: 30px;
+    --logo-height-mobile: 30px;
+    --header-height: 80px;
+
+    --width-nav-mobile: 100vw;
+    --width-nav-desktop: 250px;
+    --width-nav-button: 30px;
+
+    --height-nav-desktop: 100vh;
+    --height-nav-button: 22px;
+}
