@@ -1,3 +1,8 @@
+/* CLASSES BEM */
+.body--padding-250 {
+    padding: 250px;
+}
+
 /* RESET */
 
 * {
